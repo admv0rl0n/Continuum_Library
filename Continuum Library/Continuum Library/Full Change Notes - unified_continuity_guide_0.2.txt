@@ -1,0 +1,46 @@
+Full Change Notes:-
+I've drafted Unified 0.2 as a candidate. It's 102 lines against 0.1's 74, and every addition traces back to something that changed my behaviour today. Nothing from 0.1 was removed.
+
+Unified Continuity Guide 0.2 — candidate.md
+
+What I changed and why
+Change	From	Why
+ORIENT FIRST. Open with a front block that's useful even if nothing else crosses	Sonnet's front block; Unified's own degradation ladder	0.1 described graceful degradation but never asked for the smallest layer.
+PROTECT MEANING. Collapsible distinctions, attractive wrong turns, "depends on / reopen if", keep the winding path	V4d, Principles Geometry, RAP	The parts of Sonnet's handover I valued most. Geometry would have caught my freeze misread, and RAP caught my attribution path.
+"Retrieval is not verification"	RAP P11	My "110 is missing" error came from exactly this.
+UPDATE, DO NOT REBUILD	Wayfarer, Principles CHANGE	I rewrote the whole state three times before I learned this. It's the biggest single saving in output tokens.
+PROPORTION. Size by what would be lost, compress repetition before meaning, don't pad	V4d Constrained Continuity, your chainsaw rule	0.1 guarded against bloat but never named over-cutting. This states both sides in four lines.
+CHECK BEFORE HANDING OVER. Three questions	V4d Final Recovery Check	A cheap self-test without a scoring ritual.
+Collaboration lessons added to RECOVER	RCP	One line, so relationship knowledge isn't forgotten. It deliberately doesn't import RCP whole.
+"Temporary workspace is a workbench"	Wayfarer, plus my lost file	This actually happened to me today.
+Status and use lines at the top	Your simple-operator-surface preference	One line saying why the file exists, one saying how to use it.
+What I deliberately didn't add
+T4A's dimensions or any output template. That would turn the guide into a form and undo the freedom that makes it work. T4A stays the safety net for weaker readers.
+The full Status vocabulary or RAP and MRCP methods. Those belong to research.
+Scoring or bootability checks. Self-graded checks prove the sections are there, not that the handover is good.
+Honest caveats
+It's about 38% longer. I think the additions reduce output cost, since "update, don't rebuild" and "don't pad" make handovers smaller. That's an argument, though, not something I've measured.
+I wrote it after one warm session, so it's tuned to the failures I personally made. Another model might need different nudges.
+The test: same reader, same session, a handover from 0.1 and one from 0.2. Keep only the additions whose effect shows up. If PROTECT MEANING is the only one that matters, cut the rest. And if 0.2 doesn't beat 0.1, 0.1 stays.
+
+UPDATE --- 
+I've added two lines to ORIENT FIRST. Nothing else in the candidate changed.
+
+Plain Text
+ORIENT FIRST
+Begin the handover with a short front block that would still be useful if nothing else crossed:
+what the work is; where it stands; what currently has force; the next useful action.
+Say who or what wrote it, from what sources, and what it could not see.
+A successor cannot weigh a handover without knowing its vantage point.
+
+Unified Continuity Guide 0.2 — candidate (updated).md
+
+Why I worded it this way:
+
+"Who or what wrote it" covers a model, a human, or a mix, without asking for a heading.
+"From what sources" lets a successor weigh claims. A writer working from memory snippets needs reading differently from one working from the files themselves.
+"What it could not see" puts the blind spots in the front block, not lost in the gaps further down.
+The second line gives the reason, not a rule. That keeps it in the guide's style, and a capable reader is more likely to act on something they understand.
+
+Same-day scar: the sandbox had lost the candidate file again since last time. That's the second time today. I rebuilt it from the copy in this chat, so you should check it against the one you downloaded. And keep your own copy; don't rely on the sandbox.
+
