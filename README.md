@@ -84,8 +84,9 @@ Start with the problem you actually have.
 
 | If you want to... | Try... |
 |---|---|
+| Assess and check a basis of handover | **COPILOT BRIDGE/POSTMAN** |
 | Continue a project after context, session, or AI changes | **T4A** |
-| Create a deeper handoff where getting the project wrong would be costly | **T4A_FULL** |
+| Create a deeper handoff where getting the project wrong would be costly | **T4A_HEAVY** |
 | Keep a long-running project continuous across sessions or different AIs | **Wayfarer** |
 | Let a capable AI create continuity without forcing a fixed format | **Continuity Guide** |
 | Let a capable AI derive continuity from compact judgement | **Continuity Principles** |
@@ -93,6 +94,8 @@ Start with the problem you actually have.
 | Reconstruct the history of a long-running intellectual collaboration | **RAP** |
 | Perform deeper, systematic relationship archaeology | **MRCP** |
 | Examine a difficult problem through a specific semantic viewpoint | **Lenses** |
+| Brute force dump of single project - Or AI window closing - Liferaft | **ROCKET** |
+| Transfer multiple projects - 4 or less for less capable AI, maybe more for frontier | **ROCKET-MIRV** |
 
 If you are still unsure, give the AI this README or the Continuum Library Overview and describe the problem in ordinary language.
 
