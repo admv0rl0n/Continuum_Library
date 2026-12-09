@@ -1,0 +1,190 @@
+# SEMANTIC TRACE 0.1
+## T4A Companion — Experimental Instrument
+
+**Status:** Experimental  
+**Authority:** None  
+**Relationship:** Companion to T4A; does not modify or replace the T4A Floor.  
+**Purpose:** Observe and record the behavioural effects of semantic handles during continuity recovery.
+
+---
+
+## 00 — RESEARCH QUESTION
+
+Can individual semantic handles, such as FORCE, produce disproportionately large or distinctive changes in interpretation, recovery, judgement and continuity?
+
+Can these effects be observed, compared, reproduced and eventually explained?
+
+The trace records what happens. It does not assume that the AI can explain why it happened.
+
+## 01 — EXPERIMENT IDENTITY
+
+- Experiment ID:
+- Date:
+- Model:
+- Model version:
+- Capability/access information:
+- T4A version:
+- Source material:
+- Semantic handle(s):
+- Run identifier:
+- Output/token constraints:
+- Other relevant conditions:
+
+## 02 — BASELINE
+
+Record the starting conditions before introducing the handle.
+
+- What information was available?
+- What was already understood?
+- What relationships were already identified?
+- What decisions or conclusions already existed?
+- What uncertainties remained?
+- What would constitute a meaningful change?
+
+Preserve the baseline output.
+
+## 03 — HANDLE INTRODUCTION
+
+For each handle:
+
+- Handle:
+- Exact wording:
+- Location in instruction:
+- Context in which introduced:
+- Other handles present:
+- Was the handle explicitly explained or left uninterpreted?
+
+Do not silently substitute synonyms or definitions.
+
+## 04 — OBSERVED EMERGENCE
+
+Record anything that appeared or changed during recovery.
+
+For each observation:
+
+- Observation ID:
+- Newly recovered concept:
+- Newly identified relationship:
+- Newly identified constraint:
+- Newly identified tension:
+- Newly identified implication:
+- Source evidence:
+- Was this information explicit, implicit or previously overlooked?
+- Was it genuinely new, or merely newly expressed?
+
+Record unexpected effects even when their significance is unclear.
+
+## 05 — SEMANTIC LEVERAGE PROFILE
+
+Qualitatively assess the handle.
+
+- **Reach:** How many distinct dimensions did it influence?
+- **Depth:** Did it produce superficial associations or meaningful understanding?
+- **Connectivity:** Did it reveal relationships between previously separate elements?
+- **Amplification:** Did it change the significance of existing information?
+- **Transformation:** Did it alter judgement, priorities or next actions?
+- **Persistence:** Did its effects survive into the final continuity artifact?
+- **Cost:** What additional tokens, complexity or processing were required?
+
+Record observations separately from numerical scores.
+
+## 06 — TRANSFORMATION RECORD
+
+Compare baseline and resulting T4A outputs.
+
+- What changed in STATE?
+- What changed in FORCE?
+- What changed in UNDERSTANDING?
+- What changed in RELATIONSHIPS?
+- What changed in GAPS?
+- What changed in TENSION?
+- What changed in NEXT?
+- What changed in TRAJECTORY?
+
+Record absent or unchanged dimensions too.
+
+## 07 — LOSS AND ABLATION
+
+Where comparison runs are available:
+
+- What disappeared when the handle was removed?
+- What became harder to recover?
+- Which relationships were lost?
+- Did judgement change?
+- Did the next action change?
+- Did the same information remain recoverable through another handle?
+
+Distinguish actual loss from differences in wording.
+
+## 08 — UNEXPECTED EFFECTS
+
+A protected research section.
+
+Record effects that:
+- Were not predicted before the run.
+- Could not be adequately explained afterwards.
+- Appeared disproportionate to the handle's apparent meaning.
+- Occurred through combinations of handles.
+- Contradicted previous expectations.
+
+Do not discard an observation because the AI cannot explain it.
+
+## 09 — ATTRIBUTION AND EVIDENCE
+
+Classify each significant finding:
+
+- OBSERVED: Directly present in the output.
+- COMPARED: Difference demonstrated against a control.
+- REPLICATED: Reappeared in another run.
+- CROSS_MODEL: Reappeared in another model.
+- HYPOTHESIS: Proposed explanation.
+- UNKNOWN: Mechanism or attribution unresolved.
+
+A model's retrospective explanation is not independent evidence of its internal mechanism.
+
+## 10 — INTERNAL TRACE (OPTIONAL)
+
+If instrumented model access is available, attach:
+
+- Activation measurements.
+- Layer-specific feature measurements.
+- Relevant feature attribution.
+- Intervention results.
+- Changes in internal representations.
+- Instrumentation and measurement limitations.
+
+Never infer internal activation or semantic weight from generated prose alone.
+
+## 11 — FINAL T4A OUTPUT
+
+Attach or reference the actual T4A continuity artifact.
+
+Record:
+
+- Completeness:
+- Bootability:
+- Material continuity recovered:
+- Important omissions:
+- Changes in judgement:
+- Changes in next action:
+- Output token count:
+
+The continuity artifact is the primary behavioural result. The trace is its experimental companion.
+
+## 12 — RESEARCH CONCLUSION
+
+- What demonstrably happened?
+- What appears to have happened?
+- What remains uncertain?
+- What surprised us?
+- What should be tested again?
+- Did the handle earn its weight?
+- Is the handle itself valuable, or is the recovered continuity valuable?
+
+**Final principle:**
+
+The handle is not the discovery merely because it produces an interesting response.
+
+The discovery is the repeatable, useful effect that survives examination.
+
+**Observe widely. Attribute carefully. Preserve surprises. Measure behaviour. Keep the mystery honest.**
