@@ -1,6 +1,6 @@
 # Continuum Library
 # The Library is the end product and end research of the whole tape family. The tooling has been honed and improved, and various options for specific continuity have been built. 
-# Other Repositories are nominally old vs this one. 
+# My Other Repositories are nominally old vs this one. 
 
 ## Rich research. Simple tools.
 
